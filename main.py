@@ -44,4 +44,4 @@ def jarvis():
             print("JARVIS: Bu buyruqni hali bilmayman.")
 
 if __name__ == "__main__":
-    jarvis()
+    jarvis() 
